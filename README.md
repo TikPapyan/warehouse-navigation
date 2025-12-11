@@ -15,7 +15,8 @@ This project implements and compares multiple Reinforcement Learning (RL) algori
 
 The trained agent achieves a 100% success rate with an average reward of 25.7 per episode.
 
-Demonstration
+## Demonstration
+
 ![til](visualization/agent_demo.gif)
 
 ## Quick Start
